@@ -10,3 +10,4 @@ Ver estes métodos:
 - WPGMA
 	. goeBurst
 	. eburst
+ver nesta url: http://evolution.genetics.washington.edu/phylip/software.dist.html#bottom
